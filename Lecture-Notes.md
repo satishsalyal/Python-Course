@@ -560,7 +560,7 @@
 
 ### 2.1 Python Installation
 
-*Source image: [914587568_1032655613198294_5139468293251605398_n.png](images/914587568_1032655613198294_5139468293251605398_n.png)*
+*Source image: [Installation and Development Tools](images/image2.png)*
 
 #### 2.1.1 Prerequisites
 

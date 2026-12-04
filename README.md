@@ -6,14 +6,14 @@
 | No. | Topic | Source sheets |
 |-----|-------|---------------|
 | 1 | [Python Introduction](Lecture-Notes.md#1-python-introduction) | 1 |
-| 2 | [Installation and Development Tools](Lecture-Notes.md#2-installation-and-development-tools) | 5 |
-| 3 | [Python Syntax and Indentation](Lecture-Notes.md#3-python-syntax-and-indentation) | 2 |
-| 4 | [Keywords and Identifiers](Lecture-Notes.md#4-keywords-and-identifiers) | 2 |
-| 5 | [Data Types and Type Conversion](Lecture-Notes.md#5-data-types-and-type-conversion) | 2 |
-| 6 | [Operators](Lecture-Notes.md#6-operators) | 3 |
-| 7 | [Input and Output](Lecture-Notes.md#7-input-and-output) | 2 |
+| 2 | [Installation and Development Tools](Lecture-Notes.md#2-installation-and-development-tools) | 1 |
+| 3 | [Python Syntax and Indentation](Lecture-Notes.md#3-python-syntax-and-indentation) | 1 |
+| 4 | [Keywords and Identifiers](Lecture-Notes.md#4-keywords-and-identifiers) | 1 |
+| 5 | [Data Types and Type Conversion](Lecture-Notes.md#5-data-types-and-type-conversion) | 1 |
+| 6 | [Operators](Lecture-Notes.md#6-operators) | 1 |
+| 7 | [Input and Output](Lecture-Notes.md#7-input-and-output) | 1 |
 | 8 | [Python Strings](Lecture-Notes.md#8-python-strings) | 1 |
-| 9 | [Conditional Statements and Loops](Lecture-Notes.md#9-conditional-statements-and-loops) | 5 |
+| 9 | [Conditional Statements and Loops](Lecture-Notes.md#9-conditional-statements-and-loops) | 1 |
 | 10 | [Python Pattern Programs](Lecture-Notes.md#10-python-pattern-programs) | 1 |
 | 11 | [Python Data Structures Overview](Lecture-Notes.md#11-python-data-structures-overview) | 1 |
 | 12 | [Lists](Lecture-Notes.md#12-lists) | 2 |
@@ -22,7 +22,7 @@
 | 15 | [Python Functions](Lecture-Notes.md#15-python-functions) | 1 |
 | 16 | [Python Modules and Packages](Lecture-Notes.md#16-python-modules-and-packages) | 1 |
 | 17 | [Python File Handling](Lecture-Notes.md#17-python-file-handling) | 1 |
-| 18 | [Object-Oriented Programming](Lecture-Notes.md#18-object-oriented-programming) | 3 |
+| 18 | [Object-Oriented Programming](Lecture-Notes.md#18-object-oriented-programming) | 1 |
 | 19 | [Python Exception Handling](Lecture-Notes.md#19-python-exception-handling) | 1 |
 | 20 | [Python Advanced Topics](Lecture-Notes.md#20-python-advanced-topics) | 1 |
 

@@ -7311,7 +7311,7 @@ print(sys.path)
 
 ## 17 Python File Handling
 
-*Source image: [912607550_1440663747714422_7714185856196194925_n.png](images/912607550_1440663747714422_7714185856196194925_n.png)*
+Source image: [File Handling](images/image3.png)
 
 **Read, Write and Work with Files Easily** — *"File handling helps us store data permanently in files like .txt, .csv, .json, etc."*
 

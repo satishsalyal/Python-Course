@@ -1181,7 +1181,7 @@ plt.show()
 
 ### 3.1 Python Syntax
 
-*Source image: [905960814_1481818451676435_7517671516028661993_n.png](images/905960814_1481818451676435_7517671516028661993_n.png)*
+*Source image: [Syntax](images/image3.1.png)*
 
 #### 3.1.1 What is Syntax?
 
